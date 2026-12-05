@@ -1,1 +1,0 @@
-import{B as e,L as t,y as n}from"../modules/shiki-CrcJGlVh.js";import{vt as r}from"../index-BIf3wnvC.js";var i={};function a(r,i){return t(),n(`div`,null,[e(r.$slots,`default`)])}var o=r(i,[[`render`,a]]);export{o as t};
